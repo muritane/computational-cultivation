@@ -15,7 +15,7 @@ MAX_COST = 5
 
 
 def schedule(seed):
-    """Two source lineages, each extended twice, with unrelated controls.
+    """Two source lineages, each extended three times, with unrelated controls.
 
     Generators are sampled before the experiment. No route receives family
     labels or generator names before choosing a candidate.
