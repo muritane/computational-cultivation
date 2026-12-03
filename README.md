@@ -37,9 +37,19 @@ The experiment writes `results/search.json` containing source manifests, per-tas
 
 Source acquisition is charged, held-out validation is exhaustive over the remaining finite inputs, and failures are recorded. The deliberately favorable related task family is a mechanism test, not evidence that arbitrary transfer learning works. No neural model is trained in this first experiment.
 
+## Experiment 002 — cumulative inheritance
+
+```sh
+python -m cultivation.cumulative --seeds 7 19 42
+```
+
+[Protocol](docs/experiment-002.md): randomized task lineages, independent controls, cached scratch search, all-seed search and a bounded evidence-based selector. All routes have equal expanded program-length limits. Source acquisition, unsuccessful probes, retention checks and restart validation are charged.
+
+The run writes `results/cumulative.json` and portable JSON seed artifacts under `results/seeds/`. Use a fresh `--library` directory and `--output` file for a separate replication. Each artifact records behavior, provenance and parent identities; reloading verifies the implementation on the full finite domain.
+
 ## Research scope
 
-See [operational foundations and roadmap](docs/foundations.md) for precise distinctions, measures, existing research dependencies and future experiments. Neural checkpoints, seed selection, architectural migration and multi-generation learning are planned extensions, not implemented capabilities.
+See [operational foundations and roadmap](docs/foundations.md) for precise distinctions, measures, existing research dependencies and future experiments. Phase 1 implements a small symbolic seed-selection policy, persistent inheritance and multi-generation accumulation. Neural checkpoints, learned selection, architecture migration and open-ended development remain planned extensions.
 
 ## License
 
