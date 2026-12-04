@@ -1,4 +1,4 @@
-"""Experiment 003: local observations, supplied composition, global resolution.
+"""Arithmetic: local observations, supplied composition, global resolution.
 
 Learn a full-adder truth table from observations of an oracle. The bit
 encoding, interpretation of the outputs, carry wiring and correctness
