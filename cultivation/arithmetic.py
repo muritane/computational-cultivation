@@ -54,13 +54,6 @@ def certified(table):
                for key in LOCAL)
 
 
-def direct_lookup(width):
-    """Same eight observations, spent on whole additions instead."""
-    return {(a, b): a + b for a, b in
-            list(product(range(2**width), repeat=2))[:8]} if width <= 5 else {
-                (0, b): b for b in range(8)}
-
-
 def evaluate(table, width, seed=7, exhaustive_limit=6, samples=1024):
     if width < 1:
         raise ValueError("positive width required")
@@ -71,7 +64,8 @@ def evaluate(table, width, seed=7, exhaustive_limit=6, samples=1024):
         pairs = product(range(bound), repeat=2)
     else:
         rng = random.Random(seed)
-        # Unique random input pairs; avoid rejection loops in small domains.
+        # Sample without replacement when the range length fits Python's limit.
+        # For larger domains use independent draws with replacement.
         pairs = ((k // bound, k % bound) for k in rng.sample(range(domain), min(samples, domain))) if domain <= 2**63 - 1 else (
             (rng.randrange(bound), rng.randrange(bound)) for _ in range(samples))
     counts = {"checked": 0, "correct": 0, "incorrect": 0, "unresolved": 0,
