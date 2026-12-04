@@ -90,4 +90,14 @@ An n-bit unsigned adder has 4^n ordered input pairs. A fixed full-adder relation
 
 This is conditional on the relation, the wiring, the bit representation and available resources. Composition may multiply admissible configuration coverage when combinations are valid and distinguishable. Coupling, equivalent outcomes, resource constraints and accumulated error can prevent such growth. Never confuse potential coverage with simultaneous execution throughput or actual tested observations.
 
-See [Experiment 003](experiment-003.md) for a bounded, executable illustration that separates observed local behavior, supplied architectural knowledge and justified generalization.
+See [the arithmetic investigation](arithmetic.md) for a bounded, executable illustration that separates observed local behavior, supplied architectural knowledge and justified generalization.
+
+## Research program
+
+1. Relationship identification: vary prior knowledge, available observations and interventions; compare memorization, learned models, symbolic identification and supplied principles on matched task classes.
+2. Factorization discovery: hide intermediate states or interfaces, investigate propagation and competing decompositions, report ambiguity and unresolved obligations.
+3. Physical adaptation: vary measurable parameters and mechanisms (camera projection, actuator response, friction); compare recalibration, residual learning, end-to-end retraining and mechanism replacement on unseen configurations.
+4. Developmental architecture: evaluate successive capability integration, retention and migration under changing conditions.
+5. Discovery methods: assess how acquired principles constrain new investigations and whether acquisition and integration can keep pace with changing requirements.
+
+Compare equivalent accepted outcomes when calculating net savings. Charge acquisition, search, validation, migration, execution and maintenance in consistent resource units; report unmeasured costs separately. Include negative results and lost coverage. Introduce supporting infrastructure only when an observed resolution or development bottleneck requires it.
