@@ -29,23 +29,18 @@ Leverage is measured by expanded correct resolution coverage, reduced cost for c
 ## Read and run
 
 - [Grounded relationship resolution](docs/relationship-resolution.md): central research direction, stages, factorization, grounding, resolution and leverage.
-- [Experiment 003](docs/experiment-003.md): local observations, unresolved cases, compositional arithmetic and the distinction between supplied and acquired knowledge.
-- [Operational foundations](docs/foundations.md): supporting cost model and links to related research.
-- [Experiment 001](docs/experiment-001.md): preliminary symbolic search and inheritance controls.
+- [Arithmetic](docs/arithmetic.md): local observations, unresolved cases, compositional arithmetic and the distinction between supplied and acquired knowledge.
 
-Python 3.10+; no third-party dependencies for these experiments.
+Python 3.10+; no third-party dependencies for the arithmetic experiment.
 
 ```sh
 python -m unittest discover -s tests -v
 python -m cultivation.arithmetic --seed 7
-python -m cultivation.experiment --seed 7
 ```
 
-Experiment 003 produces `results/arithmetic.json`. Eight local input/output observations populate a full-adder truth table; a supplied carry architecture then resolves unsigned addition at varying widths. Partial tables explicitly abstain when a required local row is unknown. Exhaustive tests at small widths and a mathematical argument conditioned on the supplied wiring distinguish checked cases from justified potential coverage at larger widths.
+The arithmetic experiment produces `results/arithmetic.json`. Eight local input/output observations populate a full-adder truth table; a supplied carry architecture then resolves unsigned addition at varying widths. Partial tables explicitly abstain when a required local row is unknown. Exhaustive tests at small widths and a mathematical argument conditioned on the supplied wiring distinguish checked cases from justified potential coverage at larger widths.
 
 The demonstration does **not** discover binary encoding, the factorization, wiring or proof structure. It establishes a mechanism under declared priors. Discovering useful relationships and factorization from less structured observations, including physical measurements and learned models, is the subsequent research problem.
-
-The earlier grid search experiment remains a preliminary study of inheritance costs, not the central grounding of this project.
 
 ## License
 
