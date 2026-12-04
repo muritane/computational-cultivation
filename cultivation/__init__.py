@@ -1,1 +1,1 @@
-"""Small experiments in cumulative computational capability."""
+"""Experiments in grounded relationship resolution."""
