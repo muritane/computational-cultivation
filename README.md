@@ -1,45 +1,51 @@
 # Computational Cultivation
 
-**Accumulation of reusable leverage over complexity.**
+**Accumulation of reusable leverage over complexity through grounded relationship resolution.**
 
-An experimental laboratory for cumulative capability acquisition, inheritance, specialization, composition and architectural migration in bounded computational systems.
+Rapidly changing requirements make capability acquisition and integration continuous operational problems. A system that learns every new configuration independently may develop more slowly than its environment changes. A system that acquires applicable relationships can instead derive, calibrate or compose solutions, investigating only what remains unresolved.
 
-The aim is not to maximize parameters, complexity or a fictional power level. It is to preserve useful discoveries in forms that reduce the cost of future discovery or expand the set of realizable capabilities.
+A new configuration is not necessarily a new principle.
 
-## Operational loop
+## Research question
+
+Which forms of acquired organization allow increasingly large classes of configurations to be resolved reliably, within finite resources, without repeating previous discovery?
+
+The unit of organization is a relationship: a constraint or transition among distinguished configurations. Complexity is not the number of such relationships; it depends on their coupling, organization, representation and cost of discovery and resolution.
+
+## Developmental progression
 
 ```text
-current configuration
-  -> discover / select a transformation
-  -> execute and evaluate
-  -> retain verified realization + provenance + costs
-  -> reuse or compose under declared compatibility conditions
-  -> measure changed capability frontier
-  -> revise discovery and selection methods
+realized events -> observations -> instances -> patterns
+  -> relationships -> invariants -> mechanisms -> principles
+  -> architectures -> discovery methods
 ```
 
-A seed is more than weights: it can contain explicit operators, models, learning procedures, dependencies, evaluation evidence and recovery checkpoints. Copying is distinct from successful execution in a new environment.
+These are forms of organization, not a mandatory universal sequence. Higher-order claims require adequate support from observations, interventions, definitions, proofs or inherited knowledge. Factorization distinguishes relationships AND their dependencies; difficulty of factorization is a research problem, not a reason to abandon it.
 
-## Start here
+The common evaluation interface is resolution: connect a claim to the evidence, assumptions, available transformations, resources and actual outcome needed to establish it. Compilability alone is not correctness. An unresolved obligation must remain visible.
 
-Requires Python 3.10+; no third-party dependencies for the initial experiment.
+Leverage is measured by expanded correct resolution coverage, reduced cost for comparable outcomes, and improved capacity to resolve future unknowns. Exponential potential coverage is possible through composition, but is not exponential execution throughput or a universal growth law.
+
+## Read and run
+
+- [Grounded relationship resolution](docs/relationship-resolution.md): central research direction, stages, factorization, grounding, resolution and leverage.
+- [Experiment 003](docs/experiment-003.md): local observations, unresolved cases, compositional arithmetic and the distinction between supplied and acquired knowledge.
+- [Operational foundations](docs/foundations.md): supporting cost model and links to related research.
+- [Experiment 001](docs/experiment-001.md): preliminary symbolic search and inheritance controls.
+
+Python 3.10+; no third-party dependencies for these experiments.
 
 ```sh
 python -m unittest discover -s tests -v
+python -m cultivation.arithmetic --seed 7
 python -m cultivation.experiment --seed 7
 ```
 
-The experiment writes `results/search.json` containing source manifests, per-task evaluations, search costs, validation costs and net reuse benefit. Run with different seeds using `--seed` and choose a destination with `--output`.
+Experiment 003 produces `results/arithmetic.json`. Eight local input/output observations populate a full-adder truth table; a supplied carry architecture then resolves unsigned addition at varying widths. Partial tables explicitly abstain when a required local row is unknown. Exhaustive tests at small widths and a mathematical argument conditioned on the supplied wiring distinguish checked cases from justified potential coverage at larger widths.
 
-## Initial experiment
+The demonstration does **not** discover binary encoding, the factorization, wiring or proof structure. It establishes a mechanism under declared priors. Discovering useful relationships and factorization from less structured observations, including physical measurements and learned models, is the subsequent research problem.
 
-[Experiment 001](docs/experiment-001.md) compares bounded primitive-program search on synthetic 3x3 binary-grid tasks against search with a relevant or unrelated retained operator. The underlying primitive work of a composed operator is counted; inheritance is not magic execution.
-
-Source acquisition is charged, held-out validation is exhaustive over the remaining finite inputs, and failures are recorded. The deliberately favorable related task family is a mechanism test, not evidence that arbitrary transfer learning works. No neural model is trained in this first experiment.
-
-## Research scope
-
-See [operational foundations and roadmap](docs/foundations.md) for precise distinctions, measures, existing research dependencies and future experiments. Neural checkpoints, seed selection, architectural migration and multi-generation learning are planned extensions, not implemented capabilities.
+The earlier grid search experiment remains a preliminary study of inheritance costs, not the central grounding of this project.
 
 ## License
 
