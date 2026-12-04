@@ -1,5 +1,7 @@
 # Operational foundations
 
+The primary direction is now [grounded relationship resolution](relationship-resolution.md). The reuse and cost-accounting concepts below support that direction; seed accumulation is not an end in itself.
+
 ## Direction
 
 Cultivation is the accumulation of reusable leverage over complexity, not the accumulation of complexity for its own sake.
@@ -54,13 +56,13 @@ These are conceptual dependencies, not runtime imports:
 - [Primitive control and generative architecture](https://github.com/muritane/capability_systems/blob/main/from_primitive_control_to_generative_architecture.md)
 - [Reality-grounded agency](https://github.com/muritane/reality-grounded-agency)
 
-## Implementation roadmap
+## Research roadmap
 
-- Phase 0: finite operator discovery, inheritance, cost accounting and negative controls.
-- Phase 1: repeated source/target families, randomized compositions, irrelevant and misleading seeds, persistent artifact loading, selection cost and stronger program-search baselines.
-- Phase 2: small neural models; scratch vs relevant vs unrelated initialization, fixed evaluation thresholds, controlled optimization budgets and retention tests.
-- Phase 3: architecture migration via partial transfer, adapters, distillation and operator substitution.
-- Phase 4: dependency-aware execution and recovery; evaluate integration with adaptive-capability-architecture, orgmap and diagnostic-resolution.
-- Phase 5: learn seed-selection and discovery policies using recorded successes and failures; evaluate on independently held-out task families.
+- Grounding demonstration: finite arithmetic; distinguish acquired local observations, supplied factorization and composition, actual execution, and formally justified configuration coverage.
+- Relationship identification: vary prior knowledge, available observations and interventions; compare memorization, learned models, symbolic identification and supplied principles on matched task classes.
+- Factorization discovery: hide intermediate states or interfaces, investigate propagation and competing decompositions, report ambiguity and unresolved obligations.
+- Physical adaptation: vary measurable parameters and mechanisms (e.g. camera projection, actuator response, friction); compare recalibration, residual learning, end-to-end retraining and mechanism replacement on unseen configurations.
+- Developmental architecture: evaluate successive capability integration, retention and migration under changing conditions. Use reusable seeds and libraries when they address an observed development bottleneck.
+- Discovery methods: assess how previously acquired principles constrain new investigations, and whether acquisition and integration can keep pace with changes in requirements.
 
-Every phase requires measured evidence before promotion to a general claim.
+Preliminary finite operator-search experiments are retained as evidence about reuse costs, not evidence that relationship discovery has been solved. Every phase requires measured evidence before promotion to a general claim.
