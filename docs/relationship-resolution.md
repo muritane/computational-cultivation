@@ -8,6 +8,43 @@ A new configuration is not necessarily a new principle.
 
 Cultivation is the progressive acquisition and organization of grounded relationships through which increasingly large classes of configurations become resolvable, with less independent discovery required for subsequent development. Accumulation is valuable only insofar as it expands reliable resolution, reduces cost, or improves discovery capacity.
 
+## Cultivation is not qualification for cultivation
+
+Cultivation fiction provides an illustrative contrast between represented progression and acquired organization. A narrative can declare a new realm, an enormous energy reserve, universal recognition or an affinity for some technique without specifying how any corresponding operation is realized. Fiction need not implement its imagined world to serve its literary purpose. The distinction matters when its progression architecture is taken as a model for actual development.
+
+A minimal software analogy:
+
+```rust
+struct Cultivator {
+    level: u64,
+}
+
+fn advance(cultivator: &mut Cultivator) {
+    cultivator.level += 1_000_000;
+    println!("You have advanced a million levels.");
+}
+```
+
+If executed under suitable conditions, this changes a represented numerical state and produces output. It does not by itself establish an additional perceptual, computational or physical capability. A level can participate in real game mechanics if other implemented relationships interpret it, but the magnitude of the counter alone does not establish those relationships.
+
+Distinguish:
+
+- An acquired or newly accessible operation.
+- A description, record or estimate of that operation.
+- A classification of a developmental state.
+- Recognition of that classification by another participant.
+- Access to resources made conditional on the classification.
+
+These can interact without being interchangeable. An affinity-testing stone in a fictional sect may measure an existing property; the sect's use of its reading to regulate admission is an additional implemented relationship. A cultivation manual may save discovery costs through applicable retained knowledge. Its rarity, ceremonial status or restricted distribution does not by itself improve its correspondence or applicability. A guide may facilitate learning without being a necessary authorizer of learning.
+
+In actual computational work, obtaining access to an existing compiler, decoding previously inaccessible asset data, integrating a device interface, or retaining a reusable relationship can change what an agent or coupled organization can do. Such changes need not involve an increase in rank or recognition. A short valid command can mobilize extensive existing organization; a long account of extraordinary abilities may only be a description. Neither the length of a message nor the magnitude of its declared values establishes the capability it refers to.
+
+The developmental forms in this document therefore are not grades, qualification gates, or a measure of a person's worth. Observation, exploration, learning and interaction do not acquire their actuality through a credential. Evaluation applies to a particular claim or purpose when a comparison is introduced; it is not an inherent prerequisite of activity. Authorization may be an actual condition of access to a particular resource without being a general condition of investigation.
+
+Reuse is also part of development. Reconstructing an entire tool to resolve a local question is not inherently superior to invoking an available tool. Conversely, investigating how that tool works can be a distinct worthwhile task. The [resolution economics note](https://github.com/muritane/coupled-learning-economics/blob/main/docs/resolution-economics.md) treats the resource and correspondence tradeoffs between these paths. [Structural Constitution](https://github.com/muritane/structural-constitution) distinguishes actuality from description and evaluation; the [Hutter Prize correspondence and clarification](https://github.com/muritane/miscellaneous/blob/master/Hutter_prize/whitepaper.md) distinguish transmitted references from existing realization mechanisms.
+
+The research question remains which organization is actually acquired, reused or extended, and which relationships or operations thereby become available under the relevant conditions. No universal cultivation level, institutional hierarchy or numerical progression follows from that question.
+
 ## Relationship as a unit of organization
 
 A relationship constrains admissible configurations. A general representation is R ⊆ X₁ × ... × Xₙ. Functions, predicates, equations, constraints, probabilistic dependencies and state transitions are particular forms. The increment y = x + 1 and a Boolean operation are simple examples; physical interactions and coupled mechanisms are more involved ones.
