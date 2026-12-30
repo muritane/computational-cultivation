@@ -12,6 +12,8 @@ Which forms of acquired organization allow increasingly large classes of configu
 
 The unit of organization is a relationship: a constraint or transition among distinguished configurations. Complexity is not the number of such relationships; it depends on their coupling, organization, representation and cost of discovery and resolution.
 
+Cultivation here concerns actual acquired or newly accessible organization, not a fictional level counter, qualification for learning, or recognition of personal worth. A description of a capability is not its realization; an existing tool or guide can reduce acquisition costs without being an inherent prerequisite of investigation. See [cultivation and qualification](docs/relationship-resolution.md#cultivation-is-not-qualification-for-cultivation).
+
 ## Developmental progression
 
 ```text
